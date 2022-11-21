@@ -51,3 +51,25 @@ Traditional touch typing fingerings:
 ![touchtyping](https://user-images.githubusercontent.com/105921721/203040700-25037fb6-ab7e-4fe2-b062-2f45c7183a8d.png)
 
 ## Alternation
+alternation is alternating hands with each letter typed, An example of alternation would be typing 'us' on qwerty:
+
+![alternation](https://user-images.githubusercontent.com/105921721/203077504-9ee36cc2-390b-45a2-95fd-77d95e89b8e4.png)
+
+Here are some alternation percentages for popular layouts:
+
+Qwerty: 14.2-26.2%
+
+Dvorak: 23.7-44.3%
+
+Colemak: 15.7-30.1%
+
+Workman: 15.3-29.3%
+
+## Rolls
+Rolls are typing a two letters on the same hand going in the same direction examples are 're' and 'er' on Qwerty:
+
+![rolls](https://user-images.githubusercontent.com/105921721/203096263-926bbe9b-24db-4ca7-b8c1-37e9c952c07e.png)
+
+Rolls are generally considered to be a good metric for speed and is desired in most layouts, this can be broken down into two sub-categories of In-rolls and Out-rolls the 're' being an Out-roll and 'er' being an In-roll.
+
+## One-Hands
