@@ -40,3 +40,5 @@ LSBs are when a word requires a bigram large lateral movement like for example t
 LSBs are part of the criticisms with Colemak having to do with D and H specifically, A sizable amount of people find it uncomfortable enough that a modified version that places them below the homerow called Colemak DH mod has become extremely popular in recent years.
 
 Colemak and Colemak DH mod:
+
+![colemak+DH](https://user-images.githubusercontent.com/105921721/203037734-f9c8111e-ac17-4f6c-afd2-0d42c0e9fac8.png)
