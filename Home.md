@@ -72,4 +72,14 @@ Rolls are typing a two letters on the same hand going in the same direction exam
 
 Rolls are generally considered to be a good metric for speed and is desired in most layouts, this can be broken down into two sub-categories of In-rolls and Out-rolls the 're' being an Out-roll and 'er' being an In-roll.
 
+Here are some Roll percentages from popular layouts:
+
+Qwerty: 20.4-36.9%
+
+Dvorak: 21.5-38.4%
+
+Colemak: 24.7-45.7%
+
+Workman: 23.4-43.3%
+
 ## One-Hands
