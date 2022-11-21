@@ -72,6 +72,8 @@ Rolls are typing a two letters on the same hand going in the same direction exam
 
 Rolls are generally considered to be a good metric for speed and is desired in most layouts, this can be broken down into two sub-categories of In-rolls and Out-rolls the 're' being an Out-roll and 'er' being an In-roll.
 
+NOTE: Some layout generators do not distinguish between Rolls and One-Hands (three letter rolls) and consider a Roll to be any number above two letters.  
+
 Here are some Roll percentages from popular layouts:
 
 Qwerty: 20.4-36.9%
@@ -83,3 +85,11 @@ Colemak: 24.7-45.7%
 Workman: 23.4-43.3%
 
 ## One-Hands
+One-Hands are just like rolls in that they are a sequence of letters in going in one direction one the same hand but they are three letters or a trigam instead of a bigram, An example of a One-Hand on Qwerty would be 'wer' as in "weren't" or 'rew' as in 'brew'.
+
+![One-Hands](https://user-images.githubusercontent.com/105921721/203108125-717ab093-68e7-48dc-8a54-039185871ceb.png)
+
+
+## Redirects
+
+
