@@ -9,8 +9,8 @@ Most alternate layouts are based around the Homerow method of typing using the m
 the red keys indicate the keys where the user would be resting their eight fingers dividing the responsibility of each finger to 3 keys except the index fingers which are responsible for 6 keys
 
 ## Same Finger Bigram (SFB)
-Same finger Bigrams or SFBs as we will refer to them from this point onward are when a finger is forced to type two letters by the same finger together with examples below on qwerty such as RT like in the word smart,
-ED like in the word education and AQ like in the word aqua:
+Same finger Bigrams or SFBs as we will refer to them from this point onward are when a finger is forced to type two letters by the same finger together with examples below on qwerty such as 'RT' like in the word smart,
+'ED' like in the word education and 'AQ' like in the word aqua:
 
 ![SFB](https://user-images.githubusercontent.com/105921721/202905854-eed136df-fc24-418b-8481-54caab46d5d9.png)
 
@@ -26,3 +26,17 @@ Colemak: 1-1.3%~
 
 Workman: 2.2-2.9%~
 
+## Same Finger Skipgram (SFS) / Disjointed SFB (DSFB)
+SFS or DSFBs are when you press two keys with the same finger like an SFB but it is separated by another letter inbetween. Examples would be the word 'hay' on qwerty:
+
+![dsfb](https://user-images.githubusercontent.com/105921721/203029971-30b417e3-d0bb-465a-a187-19f4364a28a1.png)
+
+## Lateral Stretch Bigram (LSB)
+LSBs are when a word requires a bigram large lateral movement like for example the word beyond on qwerty which has three LSBs (be,yo,on):
+
+
+![LSB](https://user-images.githubusercontent.com/105921721/203034010-2589e2bb-cb2b-42c9-b8bf-8f0a300f3a07.png)
+
+LSBs are part of the criticisms with Colemak having to do with D and H specifically, A sizable amount of people find it uncomfortable enough that a modified version that places them below the homerow called Colemak DH mod has become extremely popular in recent years.
+
+Colemak and Colemak DH mod:
