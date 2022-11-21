@@ -42,3 +42,12 @@ LSBs are part of the criticisms with Colemak having to do with D and H specifica
 Colemak and Colemak DH mod:
 
 ![colemak+DH](https://user-images.githubusercontent.com/105921721/203037734-f9c8111e-ac17-4f6c-afd2-0d42c0e9fac8.png)
+
+## Alt-fingering
+Not to be confused with Alternation, Alt-Fingering is using a different finger to press a key than the traditional typing technique such as pressing 'b' with the right hand on qwerty or typing 'z' with your ring finger rather than your pinky finger.
+
+Traditional touch typing fingerings:
+
+![touchtyping](https://user-images.githubusercontent.com/105921721/203040700-25037fb6-ab7e-4fe2-b062-2f45c7183a8d.png)
+
+## Alternation
