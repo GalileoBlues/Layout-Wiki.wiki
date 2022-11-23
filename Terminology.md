@@ -65,6 +65,8 @@ alternation is alternating hands with each letter typed, An example of alternati
 
 ![alternation](https://user-images.githubusercontent.com/105921721/203077504-9ee36cc2-390b-45a2-95fd-77d95e89b8e4.png)
 
+NOTE: Some layout generators consider Alternation to be three consecutive letters each one switching hands instead of just two letters. 
+
 Here are some alternation percentages for popular layouts:
 
 Qwerty: 14.2-26.2%
@@ -82,7 +84,7 @@ Rolls are typing a two letters on the same hand going in the same direction exam
 
 Rolls are generally considered to be a good metric for speed and is desired in most layouts, this can be broken down into two sub-categories of In-rolls and Out-rolls the 're' being an Out-roll and 'er' being an In-roll.
 
-NOTE: Some layout generators do not distinguish between Rolls and One-Hands (three letter rolls) and consider a Roll to be any number above two letters.  
+NOTE: Some layout generators do not distinguish between Rolls and One-Hands (three letter rolls) and consider a Roll to be any number above two letters, They also consider a Roll to be two consecutive letters then a third letter on the other hand.  
 
 Here are some Roll percentages from popular layouts:
 
