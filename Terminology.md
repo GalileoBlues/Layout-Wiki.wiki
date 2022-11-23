@@ -7,6 +7,17 @@ Most alternate layouts are based around the Homerow method of typing using the m
 
 the red keys indicate the keys where the user would be resting their eight fingers dividing the responsibility of each finger to 3 keys except the index fingers which are responsible for 6 keys
 
+## Finger Terminology
+Sometimes fingers may be referred in short-hand with two letter codes, The first letter denoting the hand used and the second the finger used.
+
+  | Left | Right
+-- | -- | --
+Index | LI | RI
+Middle | LM | RM
+Ring | LR | RR
+Pinky | LP | RP
+Thumb | LT | RT
+
 ## Same Finger Bigram (SFB)
 Same finger Bigrams or SFBs as we will refer to them from this point onward are when a finger is forced to type two letters by the same finger together with examples below on qwerty such as 'RT' like in the word smart,
 'ED' like in the word education and 'AQ' like in the word aqua.
