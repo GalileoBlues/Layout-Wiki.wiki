@@ -12,11 +12,11 @@ Sometimes fingers may be referred in short-hand with two letter codes, The first
 
   | Left | Right
 -- | -- | --
+Thumb | LT | RT
 Index | LI | RI
 Middle | LM | RM
 Ring | LR | RR
 Pinky | LP | RP
-Thumb | LT | RT
 
 ## Same Finger Bigram (SFB)
 Same finger Bigrams or SFBs as we will refer to them from this point onward are when a finger is forced to type two letters by the same finger together with examples below on qwerty such as 'RT' like in the word smart,
