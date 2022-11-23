@@ -121,6 +121,6 @@ Ortholinear or Ortho for short is when all the keys all placed uniformly spaced 
 ![ortholinear](https://user-images.githubusercontent.com/105921721/203611709-600940ff-0e51-45f3-b952-3d87d1885a42.png)
 
 ## Columnar-Staggered
-Columnar-Staggered or Col-Stag is when the columns of the keyboard are staggered to compensate for finger length, Atreus pictured below:
+Columnar-Staggered or Col-Stag for short is when the columns of the keyboard are staggered to compensate for finger length, Atreus pictured below:
 
 ![colstag](https://user-images.githubusercontent.com/105921721/203612067-c05a9fc9-1f97-4fcd-92e0-fdd4de9dbad9.png)
