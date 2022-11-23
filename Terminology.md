@@ -8,7 +8,7 @@ Most alternate layouts are based around the Homerow method of typing using the m
 the red keys indicate the keys where the user would be resting their eight fingers dividing the responsibility of each finger to 3 keys except the index fingers which are responsible for 6 keys
 
 ## Finger Terminology
-Sometimes fingers may be referred in short-hand with two letter codes, The first letter denoting the hand used and the second the finger used.
+Sometimes fingers may be referred in short-hand with two letter codes, The first letter denoting the hand used and the second denoting the finger used.
 
   | Left | Right
 -- | -- | --
