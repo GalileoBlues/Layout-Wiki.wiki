@@ -26,7 +26,7 @@ Same finger Bigrams or SFBs as we will refer to them from this point onward are 
 
 this is seen as the worst metric to have in a layout but with only 10 fingers and 30 keys it is unavoidable, generally the objective is to pair letters so that you have the most useful letters together but the least amount of clashes. here are SFB percentages of popular layouts for contrast:
 
-Numbers will range based on text used for analysis
+Numbers will range based on text used for analysis and the way generators handle metric definitions.
 
 Qwerty: 4.5-6.6%~
 
@@ -84,7 +84,7 @@ Rolls are typing a two letters on the same hand going in the same direction exam
 
 Rolls are generally considered to be a good metric for speed and is desired in most layouts, this can be broken down into two sub-categories of In-rolls and Out-rolls the 're' being an Out-roll and 'er' being an In-roll.
 
-NOTE: Some layout generators do not distinguish between Rolls and One-Hands (three letter rolls) and consider a Roll to be any number above two letters, They also consider a Roll to be two consecutive letters then a third letter on the other hand.  
+NOTE: Some layout generators and/or analyzers consider a roll to be two consecutive letters in the same direction on the same hand followed by another key on the other hand.
 
 Here are some Roll percentages from popular layouts:
 
@@ -101,6 +101,7 @@ One-Hands are just like rolls in that they are a sequence of letters in going in
 
 ![One-Hands](https://user-images.githubusercontent.com/105921721/203108125-717ab093-68e7-48dc-8a54-039185871ceb.png)
 
+NOTE: Some generators and/or analyzers don't distinguish between Rolls and One-Hands as they consider a Roll anything above two letters in the same direction.
 
 ## Redirects
 Redirects are letters in the sequence that change direction consisting of three letters or more on the same hand much like Rolls or One-Hands, An example of a redirect would be the word 'are' on Qwerty whereas 'aer' would be a One-hand.
