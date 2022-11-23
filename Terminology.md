@@ -1,4 +1,3 @@
-# Terminology
 
 ## Homerow
 
