@@ -7,3 +7,5 @@ I personally found that outside the AKL discord community there was a large gap 
 The problem is with documentation, Private discord servers are by nature an insular and information distributed there is not freely available anywhere else sometimes and that is the case with the AKL discord.
 
 often i find alternate layouts outside the community that people praise without understanding, without metrics, without consideration of higher level statistics. So i have started this wiki in the hopes that it will act as a place for people to learn about what i consider to be the best layouts and information on layouts on the internet
+
+Click [here](https://github.com/GalileoBlues/Layout-Wiki/wiki/Terminology) to go to Terminology which is recommended to understand layout metrics and key formations.
