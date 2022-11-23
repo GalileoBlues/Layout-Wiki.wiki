@@ -26,7 +26,7 @@ Same finger Bigrams or SFBs as we will refer to them from this point onward are 
 
 this is seen as the worst metric to have in a layout but with only 10 fingers and 30 keys it is unavoidable, generally the objective is to pair letters so that you have the most useful letters together but the least amount of clashes. here are SFB percentages of popular layouts for contrast:
 
-Numbers will range based on text used for analysis and the way generators handle metric definitions.
+DISCLAIMER: Metric percentages change based on the text, metric definitions and mathematical implementation.
 
 Qwerty: 4.5-6.6%~
 
@@ -65,9 +65,11 @@ alternation is alternating hands with each letter typed, An example of alternati
 
 ![alternation](https://user-images.githubusercontent.com/105921721/203077504-9ee36cc2-390b-45a2-95fd-77d95e89b8e4.png)
 
-NOTE: Some layout generators consider Alternation to be three consecutive letters each one switching hands instead of just two letters. 
+NOTE: Some layout generators and/or analzers consider Alternation to be three consecutive letters each one switching hands instead of just two letters. 
 
 Here are some alternation percentages for popular layouts:
+
+DISCLAIMER: Metric percentages change based on the text, metric definitions and mathematical implementation.
 
 Qwerty: 14.2-26.2%
 
@@ -87,6 +89,8 @@ Rolls are generally considered to be a good metric for speed and is desired in m
 NOTE: Some layout generators and/or analyzers consider a roll to be two consecutive letters in the same direction on the same hand followed by another key on the other hand.
 
 Here are some Roll percentages from popular layouts:
+
+DISCLAIMER: Metric percentages change based on the text, metric definitions and mathematical implementation.
 
 Qwerty: 20.4-36.9%
 
@@ -111,6 +115,8 @@ Redirects are letters in the sequence that change direction consisting of three 
 Redirects are considered to be a bad metric by some citing that the patterns can be uncomfortable or cause accuracy issues whereas others don't mind them and see them just as One-Hands that have a different pattern.
 
 Here are some Redirect percentages from popular layouts:
+
+DISCLAIMER: Metric percentages change based on the text, metric definitions and mathematical implementation.
 
 Qwerty: 7.8-13%
 
