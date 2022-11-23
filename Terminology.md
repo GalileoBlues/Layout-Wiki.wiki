@@ -60,6 +60,10 @@ Traditional touch typing fingerings:
 
 ![touchtyping](https://user-images.githubusercontent.com/105921721/203040700-25037fb6-ab7e-4fe2-b062-2f45c7183a8d.png)
 
+## Angle Mod
+
+## Wide Mod
+
 ## Alternation
 alternation is alternating hands with each letter typed, An example of alternation would be typing 'us' on qwerty.
 
