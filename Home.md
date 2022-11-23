@@ -106,3 +106,21 @@ Dvorak: 2.3-3.3%
 Colemak: 6.4-10.5%
 
 Workman: 6.4-10.3%
+
+# Hardware layouts (Key formation)
+
+## Row-Staggered
+Row-Staggered or Row-Stag for short is the standard key formation for most keyboards, ANSI Row-Stag key formation pictured below:
+
+![rowstag](https://user-images.githubusercontent.com/105921721/203611616-ffd7f417-68ba-4b39-b572-5d0f16929f9b.png)
+
+
+## Ortholinear
+Ortholinear or Ortho for short is when all the keys all placed uniformly spaced apart from each-other, Planck 40% pictured below:
+
+![ortholinear](https://user-images.githubusercontent.com/105921721/203611709-600940ff-0e51-45f3-b952-3d87d1885a42.png)
+
+## Columnar-Staggered
+Columnar-Staggered or Col-Stag is when the columns of the keyboard are staggered to compensate for finger length, Atreus pictured below:
+
+![colstag](https://user-images.githubusercontent.com/105921721/203612067-c05a9fc9-1f97-4fcd-92e0-fdd4de9dbad9.png)
