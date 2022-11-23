@@ -10,7 +10,7 @@ the red keys indicate the keys where the user would be resting their eight finge
 
 ## Same Finger Bigram (SFB)
 Same finger Bigrams or SFBs as we will refer to them from this point onward are when a finger is forced to type two letters by the same finger together with examples below on qwerty such as 'RT' like in the word smart,
-'ED' like in the word education and 'AQ' like in the word aqua:
+'ED' like in the word education and 'AQ' like in the word aqua.
 
 ![SFB](https://user-images.githubusercontent.com/105921721/202905854-eed136df-fc24-418b-8481-54caab46d5d9.png)
 
@@ -27,7 +27,7 @@ Colemak: 1-1.3%~
 Workman: 2.2-2.9%~
 
 ## Same Finger Skipgram (SFS) / Disjointed SFB (DSFB)
-SFS or DSFBs are when you press two keys with the same finger like an SFB but it is separated by another letter inbetween. Examples would be the word 'hay' on qwerty:
+SFS or DSFBs are when you press two keys with the same finger like an SFB but it is separated by another letter inbetween. Examples would be the word 'hay' on qwerty.
 
 ![dsfb](https://user-images.githubusercontent.com/105921721/203029971-30b417e3-d0bb-465a-a187-19f4364a28a1.png)
 
@@ -51,7 +51,7 @@ Traditional touch typing fingerings:
 ![touchtyping](https://user-images.githubusercontent.com/105921721/203040700-25037fb6-ab7e-4fe2-b062-2f45c7183a8d.png)
 
 ## Alternation
-alternation is alternating hands with each letter typed, An example of alternation would be typing 'us' on qwerty:
+alternation is alternating hands with each letter typed, An example of alternation would be typing 'us' on qwerty.
 
 ![alternation](https://user-images.githubusercontent.com/105921721/203077504-9ee36cc2-390b-45a2-95fd-77d95e89b8e4.png)
 
@@ -66,7 +66,7 @@ Colemak: 15.7-30.1%
 Workman: 15.3-29.3%
 
 ## Rolls
-Rolls are typing a two letters on the same hand going in the same direction examples are 're' and 'er' on Qwerty:
+Rolls are typing a two letters on the same hand going in the same direction examples are 're' and 'er' on Qwerty.
 
 ![rolls](https://user-images.githubusercontent.com/105921721/203096263-926bbe9b-24db-4ca7-b8c1-37e9c952c07e.png)
 
@@ -91,5 +91,18 @@ One-Hands are just like rolls in that they are a sequence of letters in going in
 
 
 ## Redirects
+Redirects are letters in the sequence that change direction consisting of three letters or more on the same hand much like Rolls or One-Hands, An example of a redirect would be the word 'are' on Qwerty whereas 'aer' would be a One-hand.
 
+![redirect](https://user-images.githubusercontent.com/105921721/203605654-bb2971ff-06e6-4990-96b6-eef0e41194fc.png)
 
+Redirects are considered to be a bad metric by some citing that the patterns can be uncomfortable or cause accuracy issues whereas others don't mind them and see them just as One-Hands that have a different pattern.
+
+Here are some Redirect percentages from popular layouts:
+
+Qwerty: 7.8-13%
+
+Dvorak: 2.3-3.3%
+
+Colemak: 6.4-10.5%
+
+Workman: 6.4-10.3%
