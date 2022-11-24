@@ -1,6 +1,6 @@
 ## AKL collaborated layouts:
 ### Canary
-Information on this layout taken from the Canary Github page [here](https://github.com/Apsu/Canary)
+Information on this layout taken and summarized from the Canary Github page [here](https://github.com/Apsu/Canary) it is highly recommended you read the Github page if you would like to learn more about Canary.
 
 The version of the layout below is designed to be used with angle mod on a row staggered keyboard:
 ```
@@ -14,3 +14,9 @@ w l y p b z f o u '
 c r s t g m n e i a
 q j v d k x h / , .
 ``` 
+Canary is built from the guiding principle of high Rolls while not sacrificing low SFBs or high Redirects, It has extremely high total Rolls and this gives it a "flowy" feel compared to other layouts that chose to have high alternates.
+
+Canary does not overly favor In-Rolls to Out-Rolls as the convention of In-Rolls being easier and/or faster is anecdotal and this is seen as something quickly overcome by learning the layout. Another design choice is to minimize SFBs and Redirects on the pinky finger as the variance in pinky finger lengths across the population doesn't ensure everyone will be able to use top/bottom-row pinky sequences.
+
+Canary also tries to optimize vowel SFBs and redirects by placing them on one hand in a vowel block without overloading the pinky as mentioned above. 
+
