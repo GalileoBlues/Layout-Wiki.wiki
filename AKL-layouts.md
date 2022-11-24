@@ -20,3 +20,22 @@ Canary does not overly favor In-Rolls to Out-Rolls as the convention of In-Rolls
 
 Canary also tries to optimize vowel SFBs and redirects by placing them on one hand in a vowel block without overloading the pinky as mentioned above. 
 
+### Rollla
+Information on this layout is taken and summarized from Tanamar's layouts page on Github [here] (https://github.com/samuelxyz/layouts#rollla) it is highly recommended to read this page if you are interested in Rollla.
+
+Rollla:
+```
+y o u b .  x k c l v
+ i a e n ,  m h s r t
+  ' / p w z  f d g j q
+```
+Rollla is a mod of Semi's layout called Rolll and was developed in collaboration with [<3](https://github.com/mindhatch) and trialyzer.
+
+Rollla is designed to introduce Angle mod and reduce Lateral stretching and SFS compared to Semi's Rolll.
+
+Notable characteristics are:
+* Low DSFB/SFS, fairly low SFBS and low Lateral stretching
+* Plenty of rolls, especially In-Rolls
+* Decently low Redirects despite having high amounts of Rolls and One-Hands
+* Moderate Alternation
+* T on pinky which may be intimidatingly high frequency but the movement on RP is quite low.
