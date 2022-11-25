@@ -469,3 +469,13 @@ t r n d c  y s e i a
 a i e c y  j t n r s 
  , ' w g z  b d m x 
 ```
+
+# StronglyTyped
+
+### Real
+
+```
+y l u o .  z f h c w / = 
+i r e a ,  d t n s m - 
+; j ' q x  p k b g v 
+```
