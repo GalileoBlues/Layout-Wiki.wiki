@@ -84,6 +84,14 @@ n s t h k  w r e a i
 x c m p v  z , . ' /
 ```
 
+### Wreathy
+
+```
+q g d f v  j l u o , 
+n s t h y  w r e a i 
+b c m p k  z x / ' .
+```
+
 ### Rollmak
 
 ```
