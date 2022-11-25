@@ -40,7 +40,7 @@ Notable characteristics are:
 * Moderate Alternation
 * T on pinky which may be intimidatingly high frequency but the movement on RP is quite low.
 
-## Apsu
+# Apsu
 
 ### APTv3
 
@@ -92,7 +92,7 @@ c r s t g  m n e a i
 v x y d k  j h / , .
 ```
 
-## Bryson
+# Bryson
 
 ### Nitro S
 
@@ -126,7 +126,7 @@ n r t s b  f h e i a
 j x m w z  k . ' ; ,
 ```
 
-## Flare
+# Flare
 
 ### Crouton
 
@@ -144,31 +144,31 @@ w j m b      x ' ; .
 ' a y e s n t m v j /
 x o u b l d c f k z
 ```
-## Smudge
+# Smudge
 
 ### Nerps
 
 ```
-x l d p v z k o u ;
-n r t s g y h e i a /
-q j m c w b f ' , .
+x l d p v  z k o u ;
+n r t s g  y h e i a /
+q j m c w  b f ' , .
 ```
 ### Nerts
 
 ```
-p l d v x z k o u ;
-n r t s g y h e i a /
-q j m c w b f ' , .
+p l d v x  z k o u ;
+n r t s g  y h e i a /
+q j m c w  b f ' , .
 ```
 
-## Oxey
+# Oxey
 
 ### Sturdy
 
 ```
-v m l c p x f o u j 
-s t r d y . n a e i -
-z k q g w b h ' ; ,
+v m l c p  x f o u j 
+s t r d y  . n a e i -
+z k q g w  b h ' ; ,
 ```
 
 ### Crest
@@ -213,7 +213,7 @@ h s n t g  . r e i a
 k f w d v  j c ä y ö
 ```
 
-## Colby
+# Colby
 
 ### CTGAP
 
@@ -223,14 +223,14 @@ r n t s g  y h e i a
 z b m w v  k d ' , .
 ```
 
-## Boo
+# Boo
 
 ### Boo
 
 ```
-, . u c v q f d l y
-a o e s g b n t r i
-; x ' w z p h m k j
+, . u c v  q f d l y
+a o e s g  b n t r i
+; x ' w z  p h m k j
 ```
 
 ### Siuol
@@ -241,7 +241,7 @@ r s t h d  b n e a i
 ' w v m z  p f . , ; 
 ```
 
-## Whorf
+# Whorf
 
 ### Whorf
 
@@ -283,6 +283,87 @@ s i o n l  c m t h e
 q ~ ~ x z  v f p k ~
 ```
 
+# Clemenpine
 
 
+### Pine
+
+```
+y l r d w  j m o u , 
+c s n t g  p h a e i 
+x z q v k  b f ' / .
+```
+
+### ARTS
+
+```
+q l d y g  j m o u ;
+a r t s c  p n e i h /
+z x k w v  b f ' , .
+```
+
+# Semi
+
+### Semimak
+
+```
+f l h v z  q w u o y 
+s r n t k  c d e a i ; 
+x ' b m j  p g , . / 
+```
+
+### Semimak-JQ
+
+```
+f l h v z ' w u o y
+s r n t k c d e a i ;
+x j b m q p g , . /
+```
+
+### Rolll
+
+```
+y o u w b  x k c l v 
+i a e n p  d h s r t 
+j / , . q  f m g ' z 
+```
+### Hyperroll
+
+```
+p c l m v  x u o y f
+n s r t d  . a e i h
+b g ' w z  / , q j k
+```
+
+### Flaw 
+
+```
+f l a w p  z k u r /
+h s o y c  m t e n i
+b j ' g v  q d . x ,
+```
+
+### foalmak
+
+```
+b x , w v  z / u t k 
+f o a l s  n e i g h 
+p ' . m c  q j y d r
+```
+
+### Vitrimak
+
+Row-Staggered:
+```
+t k v u m  i a j b r
+ w x / f p  d g q , s
+  h . ' c o  l n z y e 
+```
+
+Ortholinear:
+```
+t y q o c  a i v . e
+w , x p m  g d / j s
+h b z u f  n l ' k r
+```
 
