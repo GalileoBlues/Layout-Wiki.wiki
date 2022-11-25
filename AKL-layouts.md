@@ -39,3 +39,152 @@ Notable characteristics are:
 * Decently low Redirects despite having high amounts of Rolls and One-Hands
 * Moderate Alternation
 * T on pinky which may be intimidatingly high frequency but the movement on RP is quite low.
+
+## Apsu
+### APTv3
+
+```
+w g d f b  q l u o y
+r s t h k  j n e a i ;
+x c m p v  z , . ' /
+```
+
+### APTx
+
+```
+j c d w x  k p o u ; 
+r s t n v  y h a i e 
+l g m b q  z f . , ' 
+```
+
+### APTex
+
+```
+/ w g d b  j f o u ;
+r s t h v  y n a i l
+x c m k q  z p ' , .
+           e
+```
+
+### Adept
+
+```
+/ w m p q  z k , . ;
+r s n t g  v h a i o
+x c f d b  j l u y '
+           e
+```
+
+## Bryson
+
+### Nitro S
+
+```
+p m l d x  v c o u , 
+n t r h y  b s a e i 
+z q j f k  w g ' ; .
+```
+
+### Nitrogen
+
+```
+p m l c w  f d o u ,
+n t r s g  y h a e i
+z j q b v  x k ' ; .
+```
+
+### Hydrogen
+
+```
+p m l d f  w c o u , 
+n t r h y  b s a e i 
+z q j k x  v g ' ; .
+```
+
+### Helium
+
+```
+p l d c g  v u o y q
+n r t s b  f h e i a
+j x m w z  k . ' ; ,
+```
+
+## Flare
+
+### Crouton
+
+```
+g l d p q  z k o u , 
+c r t n v  y h a e i 
+w j m b      x ' ; . 
+           f s
+```
+
+### Aest
+
+```
+. , ; i r h w g p q
+' a y e s n t m v j /
+x o u b l d c f k z
+```
+## Smudge
+
+### Nerps
+
+```
+x l d p v z k o u ;
+n r t s g y h e i a /
+q j m c w b f ' , .
+```
+### Nerts
+
+```
+p l d v x z k o u ;
+n r t s g y h e i a /
+q j m c w b f ' , .
+```
+
+## Oxey
+
+### Sturdy
+
+```
+v m l c p x f o u j 
+s t r d y . n a e i -
+z k q g w b h ' ; ,
+```
+
+### Crest
+
+```
+w l f d k  z j u o y
+c r s t g  p n e a i
+' x v m q  b h , . ;
+```
+
+### Dvarf
+
+```
+' u o w p  q v d r f
+a i e y g  l h t n s
+, . ; c j  k m b x z
+```
+
+### Hands right
+
+```
+v l c d k  z ' u o y
+n r s t g  p h e a i
+q x w m j  b f , . ;
+```
+
+### Hands up
+
+```
+f y o u ,  k w c l p
+h i e a .  d t s r n
+b j ' z ;  v m g x q
+```
+
+
+
