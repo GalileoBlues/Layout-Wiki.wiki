@@ -41,6 +41,7 @@ Notable characteristics are:
 * T on pinky which may be intimidatingly high frequency but the movement on RP is quite low.
 
 ## Apsu
+
 ### APTv3
 
 ```
@@ -73,6 +74,22 @@ x c m k q  z p ' , .
 r s n t g  v h a i o
 x c f d b  j l u y '
            e
+```
+
+### Wreath
+
+```
+j g d f b  q l u o y 
+n s t h k  w r e a i 
+x c m p v  z , . ' /
+```
+
+### Rollmak
+
+```
+q w f p b  z l u o ; 
+c r s t g  m n e a i 
+v x y d k  j h / , .
 ```
 
 ## Bryson
@@ -185,6 +202,87 @@ f y o u ,  k w c l p
 h i e a .  d t s r n
 b j ' z ;  v m g x q
 ```
+
+### Sunntig
+
+Made for Swiss German
+
+```
+z m l b p  ' , o u ü 
+h s n t g  . r e i a 
+k f w d v  j c ä y ö
+```
+
+## Colby
+
+### CTGAP
+
+```
+q p l c j  x f o u / 
+r n t s g  y h e i a 
+z b m w v  k d ' , .
+```
+
+## Boo
+
+### Boo
+
+```
+, . u c v q f d l y
+a o e s g b n t r i
+; x ' w z p h m k j
+```
+
+### Siuol
+
+```
+x c l g k  q j u o y 
+r s t h d  b n e a i 
+' w v m z  p f . , ; 
+```
+
+## Whorf
+
+### Whorf
+
+```
+f l h d m  v w o u , 
+s r n t k  g y a e i / 
+x j b z q  p c ' ; . 
+```
+
+### RTNA
+
+```
+x d h . q  b f o u j 
+r t n a ;  g w e i s 
+l k m , /  p c z y v 
+```
+
+### ISRT
+
+```
+y c l m k  z f u , ' 
+i s r t g  p n e a o ; 
+q v w d j  b h / . x 
+```
+
+### Sind
+
+```
+y , h w f  q k o u x 
+s i n d c  v t a e r 
+j . l p b  g m ; / z 
+```
+
+### Scythe
+
+```
+b u a r j  g w d y ~
+s i o n l  c m t h e
+q ~ ~ x z  v f p k ~
+```
+
 
 
 
