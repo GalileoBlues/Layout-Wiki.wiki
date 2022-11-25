@@ -479,3 +479,11 @@ y l u o .  z f h c w / =
 i r e a ,  d t n s m - 
 ; j ' q x  p k b g v 
 ```
+
+### Dwarf
+
+```
+f l h d v  z g o u . 
+s r n t m  p y e i a 
+x j b k q  c w ' , ;
+```
