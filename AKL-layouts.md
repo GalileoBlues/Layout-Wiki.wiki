@@ -144,6 +144,15 @@ w j m b      x ' ; .
 ' a y e s n t m v j /
 x o u b l d c f k z
 ```
+
+### Zwou
+
+```
+p l d f k  z w o u , 
+n r t h y  v s a e i / 
+q j m c g  x b ' ; . 
+```
+
 # Smudge
 
 ### Nerps
@@ -159,6 +168,30 @@ q j m c w  b f ' , .
 p l d v x  z k o u ;
 n r t s g  y h e i a /
 q j m c w  b f ' , .
+```
+
+### Megamak
+
+```
+x l c w k  z f u o ; 
+y r s t m  b n e a i 
+q j g d v  p h ' , . 
+```
+
+### Sertain
+
+```
+x l d k v  z w o u ; 
+s r t n f  g y e i a / 
+q j m h b  p c ' , .
+```
+
+### Calemog
+
+```
+x l c w k  z f u y ; 
+o r s t m  b n e i a 
+q j v d g  p h ' , .
 ```
 
 # Oxey
@@ -365,5 +398,37 @@ Ortholinear:
 t y q o c  a i v . e
 w , x p m  g d / j s
 h b z u f  n l ' k r
+```
+
+# Octa
+
+### Octa8
+
+```
+y o u k x g w d l ,
+i a e n f b s t r c
+q / z h ' v p m j .
+```
+
+# Tanamr
+
+### Seht-drai
+
+Angle-Mod:
+```
+f u l v b  ; g n o j 
+s e h t k  z d r a i 
+ ' m p w q  y c x / , 
+```
+
+### Rollla
+
+Made by Tanamr and <3
+
+Angle mod:
+```
+y o u b .  x k c l v 
+i a e n ,  m h s r t 
+ ' / p w z  f d g j q 
 ```
 
