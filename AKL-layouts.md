@@ -327,12 +327,12 @@ c s n t g  p h a e i
 x z q v k  b f ' / .
 ```
 
-### ARTS
+### Straw
 
 ```
-q l d y g  j m o u ;
-a r t s c  p n e i h /
-z x k w v  b f ' , .
+x c d m q  j y o u ;
+n s t r w  p h e i a
+z b g l v  k f ' , .
 ```
 
 # Semi
