@@ -92,6 +92,14 @@ c r s t g  m n e a i
 v x y d k  j h / , .
 ```
 
+### Whorf6
+
+```
+v l h k j  g w o u . 
+s r n t m  y d e a i 
+x q b f z  p c ' , ;
+``` 
+
 # Bryson
 
 ### Nitro S
