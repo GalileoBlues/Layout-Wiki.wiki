@@ -451,3 +451,21 @@ a i e u k d h t n s x q
 y c . / j r p b v
 ```
 
+# Ec0vid
+
+### Trendei
+
+Angle mod:
+```
+k l h w b  z f o u ; 
+t r n d c  y s e i a 
+ j m g p q  x v ' , .
+```
+
+### Stacy
+
+```
+. u o f p  q k h l v 
+a i e c y  j t n r s 
+ , ' w g z  b d m x 
+```
