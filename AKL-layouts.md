@@ -432,3 +432,22 @@ i a e n ,  m h s r t
  ' / p w z  f d g j q 
 ```
 
+### Ints
+
+Angle Mod:
+```
+f o u m j  q g d p , 
+h a e r x  v s t n i 
+ ' / l w z  y c k b .
+```
+
+# Qwertron
+
+### Vietnamese Dvorak
+
+```
+ , w o ; ‘ z f g m l -
+a i e u k d h t n s x q
+y c . / j r p b v
+```
+
