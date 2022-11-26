@@ -477,6 +477,14 @@ a i e u k d h t n s x
 q y c . / j r p b v
 ```
 
+### Radish
+
+```
+v c w f q z p u o y / =
+r d s h l k t e a i -
+x j m n ; b g ' , .
+```
+
 # Ec0vid
 
 ### Trendei
