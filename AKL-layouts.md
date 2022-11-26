@@ -256,7 +256,7 @@ b j ' z ;  v m g x q
 
 Made for Swiss German
 
-This layout was generated for Swiss German and refined by Cubeman which can be found [here](https://github.com/Freeman999/sunntig)
+This layout was generated for Swiss German with the Oxeylyzer generator and refined by Cubeman which can be found [here](https://github.com/Freeman999/sunntig)
 
 ```
 z m l b p  ' , o u ü 
