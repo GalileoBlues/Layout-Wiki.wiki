@@ -472,9 +472,9 @@ h a e r x  v s t n i
 ### Vietnamese Dvorak
 
 ```
- , w o ; ‘ z f g m l -
-a i e u k d h t n s x q
-y c . / j r p b v
+, w o ; ‘ z f g m l -
+a i e u k d h t n s x
+q y c . / j r p b v
 ```
 
 # Ec0vid
