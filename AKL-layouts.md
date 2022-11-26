@@ -256,6 +256,8 @@ b j ' z ;  v m g x q
 
 Made for Swiss German
 
+This layout was generated for Swiss German and refined by Cubeman which can be found [here](https://github.com/Freeman999/sunntig)
+
 ```
 z m l b p  ' , o u ü 
 h s n t g  . r e i a 
