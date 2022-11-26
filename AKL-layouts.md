@@ -112,6 +112,8 @@ x q b f z  p c ' , ;
 
 ### Nitro S
 
+Based on Nitro which is based on a layout generated on Oxeylyzer and Co-created by Oxey, Nitro S is meant to be better in every way to Nitro.
+
 ```
 p m l d x  v c o u , 
 n t r h y  b s a e i 
@@ -119,6 +121,8 @@ z q j f k  w g ' ; .
 ```
 
 ### Nitrogen
+
+Nitrogen is based on Nitro S and it's aim is to push as much usage to the top and home rows while also keeping the same philosophy of Sturdy by Oxey using the same vowel block and similar LM and LR columns. Nitrogen has high Alternation and comparatively low Rolls.
 
 ```
 p m l c w  f d o u ,
@@ -128,13 +132,17 @@ z j q b v  x k ' ; .
 
 ### Hydrogen
 
+Hydrogen is also based on Nitro S and was made at the same time as Nitrogen, Hydrogen differs in what index columns are used and was created with the intention of promoting more In-Rolls which results in more Redirects.
+
 ```
-p m l d f  w c o u , 
-n t r h y  b s a e i 
-z q j k x  v g ' ; .
+p m l d f  b c o u , 
+n t r h y  g s a e i 
+z v j k x  q w ' ; .
 ```
 
 ### Helium
+
+Helium is a layout loosely based on Hydrogen and tries to create a new vowel arrangement that places 'U' above 'H' in the index column.
 
 ```
 p l d c g  v u o y q
