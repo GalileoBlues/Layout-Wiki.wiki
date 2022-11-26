@@ -394,14 +394,6 @@ n s r t d  . a e i h
 b g ' w z  / , q j k
 ```
 
-### foalmak
-
-```
-b x , w v  z / u t k 
-f o a l s  n e i g h 
-p ' . m c  q j y d r
-```
-
 ### Vitrimak
 
 Row-Staggered:
