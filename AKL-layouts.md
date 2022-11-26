@@ -174,7 +174,7 @@ q j m c g  x b ' ; .
 ```
 v m l w q  z x o u , 
 s t r d g  f n a e i 
-k j p c    b h ' ; .
+ k j p c    b h ' ; .
               y
 ```
 
