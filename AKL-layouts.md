@@ -189,9 +189,9 @@ q j m c w  b f ' , .
 ### Megamak
 
 ```
-x l c w k  z f u o ; 
-y r s t m  b n e a i 
-q j g d v  p h ' , . 
+x l y w k  z f o u ;
+c r s t g  b n e i a '
+j v d m q  p h / , .
 ```
 
 ### Sertain
