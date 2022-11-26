@@ -353,12 +353,12 @@ c s n t g  p h a e i
 x z q v k  b f ' / .
 ```
 
-### Straw
+### Pinball
 
 ```
-x c d m q  j y o u ;
-n s t r w  p h e i a
-z b g l v  k f ' , .
+z k d w q  j y o u ;
+n t h r v  c s e i a
+p b m l x  f g ' , .
 ```
 
 # Semi
@@ -392,14 +392,6 @@ j / , . q  f m g ' z
 p c l m v  x u o y f
 n s r t d  . a e i h
 b g ' w z  / , q j k
-```
-
-### Flaw 
-
-```
-f l a w p  z k u r /
-h s o y c  m t e n i
-b j ' g v  q d . x ,
 ```
 
 ### foalmak
