@@ -169,6 +169,15 @@ n r t h y  v s a e i /
 q j m c g  x b ' ; . 
 ```
 
+### Ridge
+
+```
+v m l w q  z x o u , 
+s t r d g  f n a e i 
+k j p c    b h ' ; .
+              y
+```
+
 # Smudge
 
 ### Nerps
@@ -326,7 +335,7 @@ i s r t g  p n e a o ;
 q v w d j  b h / . x 
 ```
 
-### Sind
+### SIND
 
 ```
 y , h w f  q k o u x 
@@ -341,6 +350,11 @@ b u a r j  g w d y ~
 s i o n l  c m t h e
 q ~ ~ x z  v f p k ~
 ```
+
+### Taipo
+
+![taipo](https://user-images.githubusercontent.com/105921721/204110833-3bb47455-f926-48ee-b157-24345ffc01b3.png)
+
 
 # Clemenpine
 
@@ -515,3 +529,4 @@ k l h w z  j f o u ,
 t r n d c  y s a e i 
 q x m p b  g v . ' ;
 ```
+
