@@ -161,14 +161,6 @@ w j m b      x ' ; .
            f s
 ```
 
-### Aest
-
-```
-. , ; i r h w g p q
-' a y e s n t m v j /
-x o u b l d c f k z
-```
-
 ### Zwou
 
 ```
@@ -208,6 +200,14 @@ q j g d v  p h ' , .
 x l d k v  z w o u ; 
 s r t n f  g y e i a / 
 q j m h b  p c ' , .
+```
+
+### Aest
+
+```
+. , ; i r h w g p q
+' a y e s n t m v j /
+x o u b l d c f k z
 ```
 
 ### Calemog
