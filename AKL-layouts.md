@@ -112,7 +112,7 @@ x q b f z  p c ' , ;
 
 ### Nitro S
 
-Based on Nitro which is based on a layout generated on Oxeylyzer and Co-created by Oxey, Nitro S is meant to be better in every way to Nitro.
+Based on Nitro which was co-created by Oxey and based on a layout generated on Oxeylyzer, Nitro S is meant to be better in every way to Nitro.
 
 ```
 p m l d x  v c o u , 
