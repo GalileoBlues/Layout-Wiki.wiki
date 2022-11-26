@@ -471,6 +471,8 @@ h a e r x  v s t n i
 
 ### Vietnamese Dvorak
 
+Based on Dvorak, Vietnamese Dvorak layout is an important addition to the collection of Vietnamese-based layouts, with honorable mentions of input methods like Telex or VNI (number-based) that are optimized for QWERTY. This layout attempts to re-innovate the Telex layout to make it even more optimized. With the vowel line on the left, this layout aims to reduce many sfbs for diphthongs, create comfortable(ish) rolls for triphthongs and also combined with consonants in order to create an overall comfortable and “rolly” typing experience.
+
 ```
 , w o ; ‘ z f g m l -
 a i e u k d h t n s x
