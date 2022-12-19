@@ -534,7 +534,7 @@ q x m p b  g v . ' ;
 
 ### Maya
 
-Inspired by layouts Nerves and Fire to create a layout with as low redirects and as possible without sacrificing rolls and atleast below 1% SFBs.  
+Inspired by layouts Nerves and Fire to create a layout with as low redirects as possible without sacrificing rolls and atleast below 1% SFBs.  
 
 Angle mod:
 ```
