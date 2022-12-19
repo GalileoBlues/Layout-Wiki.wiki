@@ -530,7 +530,7 @@ t r n d c  y s a e i
 q x m p b  g v . ' ;
 ```
 
-# adi.lela
+# Adi.lela
 
 ### Maya
 
