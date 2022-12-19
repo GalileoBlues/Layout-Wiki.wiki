@@ -549,7 +549,7 @@ Inspired by the designs of Nerves and CRST layouts like Canary and Crest to crea
 
 Angle mod:
 ```
-y l w k j  z f o u . /
-c r s t v  b n a e i -
- x m g d q  p h ' ; ,  
+y l w k j  z f o u .
+c r s t v  b n a e i
+ x m g d q  p h ' ; ,   
 ```
