@@ -530,3 +530,15 @@ t r n d c  y s a e i
 q x m p b  g v . ' ;
 ```
 
+#adi.lela
+
+### Maya
+
+Inspired by layouts Nerves and Fire to create a layout with as low redirects and as possible without sacrificing rolls and atleast below 1% SFBs.  
+
+Angle mod:
+```
+p l d g v  j f o u .
+  n r t s y  b h a e i
+   x k w c q  z m ' ; ,
+```
