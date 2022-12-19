@@ -539,6 +539,17 @@ Inspired by layouts Nerves and Fire to create a layout with as low redirects as 
 Angle mod:
 ```
 p l d g v  j f o u .
-  n r t s y  b h a e i
-   x k w c q  z m ' ; ,
+n r t s y  b h a e i
+  x k w c q  z m ' ; ,
+```
+
+### Lela
+
+Inspired by the designs of Nerves and CRST layouts like Canary and Crest to create a layout with the least possible number of redirects without adversely affecting rolls and with less than 1% SFBs. 
+
+Angle mod:
+```
+y l w k j  z f o u . /
+c r s t v  b n a e i -
+ x m g d q  p h ' ; ,  
 ```
