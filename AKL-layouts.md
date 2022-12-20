@@ -530,26 +530,37 @@ t r n d c  y s a e i
 q x m p b  g v . ' ;
 ```
 
-# Adi.lela
+# Riz.lela
 
 ### Maya
 
-Inspired by layouts Nerves and Fire to create a layout with as low redirects as possible without sacrificing rolls and atleast below 1% SFBs.  
+Maya is a keyboard layout inspired by NRTS layouts like Fire, it has minimal SFB percentage and aims to lower redirects without sacrificing rolls.
 
 Angle mod:
 ```
-p l d g v  j f o u .
-n r t s y  b h a e i
-  x k w c q  z m ' ; ,
+p l d v j  x y o u ,
+n r t s b  f h a e i
+ g z w c q  k m ' ; .
 ```
 
 ### Lela
 
-Inspired by the designs of Nerves and CRST layouts like Canary and Crest to create a layout with the least possible number of redirects without adversely affecting rolls and with less than 1% SFBs. 
+Lela is a keyboard layout that was influenced by CRST layouts like Crest. It has a small SFB percentage and aims to decrease redirects without affecting rolls.
 
 Angle mod:
 ```
 y l w k j  z f o u .
 c r s t v  b n a e i
  x m g d q  p h ' ; ,   
+```
+
+### Eka
+
+Eka is a keyboard layout that was influenced by SRTC layouts like Snug. It has a low SFB percentage and aims to lessen redirects without losing rolls.
+
+Angle mod:
+```
+b l k m g  z f o u .
+s r t c d  y n a e i
+ w v q x j  p h ' ; ,
 ```
