@@ -560,7 +560,7 @@ Eka is a keyboard layout that was influenced by SRTC layouts like Snug. It has a
 
 Angle mod:
 ```
-b l k m g  z f o u .
-s r t c d  y n a e i
- w v q x j  p h ' ; ,
+b l y v w  q f o u .
+s r t c d  z n a e i
+ k x m g j  p h ' ; ,
 ```
