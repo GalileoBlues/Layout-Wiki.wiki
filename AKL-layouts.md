@@ -532,17 +532,6 @@ q x m p b  g v . ' ;
 
 # Riz.lela
 
-### Maya
-
-Maya is a keyboard layout inspired by NRTS layouts like Fire, it has minimal SFB percentage and aims to lower redirects without sacrificing rolls.
-
-Angle mod:
-```
-p l d v j  x y o u ,
-n r t s b  f h a e i
- g z w c q  k m ' ; .
-```
-
 ### Lela
 
 Lela is a keyboard layout that was influenced by CRST layouts like Crest. It has a small SFB percentage and aims to decrease redirects without affecting rolls.
@@ -551,16 +540,16 @@ Angle mod:
 ```
 y l w k j  z f o u .
 c r s t v  b n a e i
- x m g d q  p h ' ; ,   
+ x g m d q  p h ' ; ,   
 ```
 
-### Eka
+### Maya
 
-Eka is a keyboard layout that was influenced by SRTC layouts like Snug. It has a low SFB percentage and aims to lessen redirects without losing rolls.
+Maya is a keyboard layout that was influenced by SRTC layouts like Snug. It has a low SFB percentage and aims to lessen redirects without losing rolls.
 
 Angle mod:
 ```
-b l y v w  q f o u .
-s r t c d  z n a e i
- k x m g j  p h ' ; ,
+x l k m w  q f o u .
+s r t c y  b n a e i
+ z j d g v  p h ' ; ,
 ```
