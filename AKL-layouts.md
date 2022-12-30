@@ -367,12 +367,12 @@ c s n t g  p h a e i
 x z q v k  b f ' / .
 ```
 
-### Pinball
+### Nrstmak
 
 ```
-z k d w q  j y o u ;
-n t h r v  c s e i a
-p b m l x  f g ' , .
+q w y p b  j k o u ,
+n r s t d  l h a e i
+z x c f g  v m ' ; .
 ```
 
 # Semi
