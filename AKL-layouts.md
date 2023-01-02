@@ -530,7 +530,7 @@ t r n d c  y s a e i
 q x m p b  g v . ' ;
 ```
 
-# Riz.lela
+# Lela
 
 ### Lela
 
@@ -549,7 +549,15 @@ Maya is a keyboard layout that was influenced by SRTC layouts like Snug. It has 
 
 Angle mod:
 ```
-x l k m w  q f o u .
-s r t c y  b n a e i
- z j d g v  p h ' ; ,
+m l d c z  v f o u .
+n r t s b  y h a e i
+ x k g w q  j p ' ; ,
+```
+
+### Eka
+
+```
+  m l d b v  j f o u .
+  s r t c p  y n a e i
+  z x k g w  q h ' ; ,
 ```
