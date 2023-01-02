@@ -559,7 +559,7 @@ n r t s b  y h a e i
 Eka is a keyboard layout that was influenced by SRTC layouts like Snug. It has a low SFB percentage and aims to lessen redirects without losing rolls.
 
 ```
-  m l d b v  j f o u .
-  s r t c p  y n a e i
-  z x k g w  q h ' ; ,
+m l d b v  j f o u .
+s r t c p  y n a e i
+ x k g w z  q h ' ; ,
 ```
