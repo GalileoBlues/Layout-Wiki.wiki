@@ -150,6 +150,23 @@ n r t s b  f h e i a
 j x m w z  k . ' ; ,
 ```
 
+### Gallium
+Gallium is a heavily modded version of Helium with the target goal of hand balance and index inner column balance.
+
+```
+b l d c v  z y o u , 
+n r t s g  f h a e i 
+q x m w j  k p ' ; . 
+```
+
+### Ruthenium NL
+
+```
+w d l c x  q f o u , 
+r t n s b  y h a e i 
+z k m g v  j p ' ; .
+```
+
 # Flare
 
 ### Crouton
