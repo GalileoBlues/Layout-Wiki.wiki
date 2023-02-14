@@ -300,12 +300,12 @@ k f w d v  j c ä y ö
 
 # Colby
 
-### CTGAP 4.0
+### CTGAP
 
 ```
-x c l m k  j y o u / 
-r s t h b  p n e i a 
-q g w d v  z f ' , .
+q p l c j  x f o u /
+r n t s g  y h e i a
+z b m w v  k d ' , .
 ```
 
 # Boo
