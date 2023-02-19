@@ -549,34 +549,29 @@ q x m p b  g v . ' ;
 
 # Lela
 
-### Lela
-
-The keyboard layout Lela was inspired by CRST keyboard layouts like Crest. While not impacting rolls, it has a low SFB percentage and seeks to cut down on redirects.
-
-Angle mod:
-```
-y l w k j  z f o u .
-c r s t v  b n a e i
- x g m d q  p h ' ; ,   
-```
-
 ### Maya
 
-Gallium and other NRTS keyboard layouts had an influence on Maya. It attempts to decrease redirection without sacrificing rolls and has a low SFB percentage.
+Angle mod:
+```
+b l d g q  j f o u '
+n r t s v  k h a e i
+ x m c w z  p y . / ,  
+```
+
+### Nila
 
 Angle mod:
 ```
-m l d c z  v f o u .
-n r t s b  y h a e i
- x k g w q  j p ' ; ,
+x d l g v  j f o u '
+r t n s b  q h a e i
+ k m c w z  p y . / ,
 ```
 
-### Eka
+### Lela
 
-Eka is a keyboard layout that was influenced by SRTC layouts like Snug. It has a low SFB percentage and aims to lessen redirects without losing rolls.
-
+Angel mod:
 ```
-m l d b v  j f o u .
-s r t c p  y n a e i
- x k g w z  q h ' ; ,
+y l w k z  j f o u '
+c r s t v  b h a e i
+ x g d m q  p n . / ,
 ```
