@@ -569,6 +569,8 @@ r t n s b  q h a e i
 
 ### Lela
 
+Not recommended by the creator anymore but stays here for legacy reasons.
+
 Angel mod:
 ```
 y l w k z  j f o u '
