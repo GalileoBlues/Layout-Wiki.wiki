@@ -161,10 +161,24 @@ q x m w j  k p ' ; .
 
 ### Ruthenium NL
 
+Ruthenium NL is a mod of the original made by Stronglytyped and Bryson with the goal of making a layout with HL since it's very low SFBs in a column with L.
+
+this mod switches out N and H allowing H to be on vowel hand index lowering Redirects and allows for Y to be on the index rather than above I.
+
 ```
 w d l c x  q f o u , 
 r t n s b  y h a e i 
 z k m g v  j p ' ; .
+```
+
+### Thallium
+
+Thallium is a layout based on Whorf made in mind with the concept of "consonant blocks" inspired by the way that this vowel block has diagonal rolls like `au` and `eo` the idea was to recreate this with consonants such as `th` and `dn`.
+
+```
+f d h q z  j p o u , 
+s t n r m  g c a e i 
+v k b l x  w y ' ; .
 ```
 
 # Flare
