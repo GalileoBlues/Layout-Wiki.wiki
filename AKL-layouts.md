@@ -522,9 +522,18 @@ x j m n ; b g ' , .
 
 Angle mod:
 ```
-k l h w b  z f o u ; 
-t r n d c  y s e i a 
- j m g p q  x v ' , .
+k l h w b  z f o u '
+t r n d c  y s e i a
+ j m g p q  x v " , .
+```
+
+### Flow
+
+Angle mod:
+```
+v p h m z  j f o u '
+s n r t x  y c e i a
+ b l d k q  g w " , .
 ```
 
 # StronglyTyped
