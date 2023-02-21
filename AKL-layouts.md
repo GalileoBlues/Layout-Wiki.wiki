@@ -536,6 +536,13 @@ s n r t x  y c e i a
  b l d k q  g w " , .
 ```
 
+Matrix / ISO Angle mod:
+```
+x p h m z  j f o u '
+s n r t k  y c e i a
+v b l d q  g w " , .
+```
+
 # StronglyTyped
 
 ### Real
